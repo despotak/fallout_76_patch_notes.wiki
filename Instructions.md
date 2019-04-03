@@ -31,7 +31,7 @@ An `.esu` file (Elder Scrolls Update) is an extension that TES4Gecko introduced 
 
 **ATTENTION:** You will need the 64bit version of xEdit for this part. The 32bit one will give you an *"Out of memory error"*.
 
-Load your backed up version of your FO76 with xEdit. You should use the `-D:` command line to point to your backup folder. In my case, I will start xEdit by typing `.\xEdit -D:"L:\OneDrive\Archive\Fallout 76\1.1.0.8\Fallout 76\Data" -fo76` on a shell:
+Load your backed up version of your FO76 with xEdit. You should use the `-D:` command line option to point to your backup folder. In my case, I will start xEdit by typing `.\xEdit -D:"L:\OneDrive\Archive\Fallout 76\1.1.0.8\Fallout 76\Data" -fo76` on a shell:
 
 ![shell](https://i.imgur.com/4AoXdq6.png)
 
@@ -79,9 +79,9 @@ Rename to `SeventySixDelta [old_game_version] to [new_game_version].esu`
 
 ### How to check for differences using the `.esu`
 
-Load your backed up version of your FO76 with xEdit. You should use the `-D:` command line to point to your backup folder. In my case, I will start xEdit by typing `.\xEdit -D:"L:\OneDrive\Archive\Fallout 76\1.1.0.8\Fallout 76\Data" -fo76` on a shell:
+Load your backed up version of your FO76 with xEdit. You should use the `-D:` command line option to point to your backup folder. In my case, I will start xEdit by typing `.\xEdit -D:"L:\OneDrive\Archive\Fallout 76\1.0.2.3\Fallout 76\Data" -fo76` on a shell:
 
-![shell](https://i.imgur.com/4AoXdq6.png)
+![shell 2](https://i.imgur.com/Q2ccIEs.png)
 
 Load xEdit with `SeventySix.esm` and all the `.esu` you want to load. Make sure to load all the intermediate `.esu` files as well. So, if your base `.esm` is v1.0.6.0 and you want to see all the diffs up to v1.1.1.2, load the base `.esm`, the `v1.0.6.0 to v1.1.0.8.esu`, and the `v1.1.0.8 to v1.1.1.2.esu`
 
